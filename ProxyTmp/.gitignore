@@ -1,0 +1,23 @@
+# Ignore build outputs and temp files
+bin/
+obj/
+*.user
+*.suo
+*.tmp
+*.log
+
+# Ignore VSCode settings
+.vscode/
+
+# Ignore dotnet artifacts
+*.dll
+*.exe
+*.pdb
+
+# Ignore OS/filesystem artifacts
+.DS_Store
+Thumbs.db
+
+# Ignore other user/test artifacts
+*.swp
+*.bak
